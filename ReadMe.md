@@ -1,49 +1,34 @@
 <!-- ================= CYBERSECURITY PROFILE HEADER ================= -->
 
 
-<!-- ================= PROFILE HEADER ================= -->
-
+<
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:080D12,50:102A20,100:080D12&height=180&section=header&text=DIVYANSH%20TAK&fontSize=54&fontColor=E8FFF1&fontAlignY=42&desc=OFFENSIVE%20SECURITY%20%7C%20PENETRATION%20TESTING&descSize=16&descAlignY=65&descColor=56E89A&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:061A11,35:087443,70:0B9B58,100:061A11&height=145&section=header&text=DIVYANSH%20TAK&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=OFFENSIVE%20SECURITY%20%7C%20PENETRATION%20TESTING&descSize=14&descAlignY=65&descColor=BCFFD9&animation=fadeIn"
   width="100%"
-  alt="Divyansh Tak - Offensive Security"
+  alt="Divyansh Tak | Offensive Security"
 />
-
-<br/>
 
 <h3>Security Researcher | Ethical Hacker</h3>
 
 <p>
-  Web Application Security &nbsp; • &nbsp;
-  API Security &nbsp; • &nbsp;
-  Vulnerability Research
+  Web Application Security • API Security • Vulnerability Research
 </p>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=56E89A&center=true&vCenter=true&width=700&height=35&lines=Identifying+Security+Weaknesses.;Researching+Real-World+Vulnerabilities.;Building+Practical+Security+Tools.;Exploring+AI+%26+Application+Security."
-  alt="Security research focus"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=1000&color=39D98A&center=true&vCenter=true&width=650&height=25&lines=Offensive+Security+%26+Vulnerability+Research;Web+%26+API+Penetration+Testing;Bug+Bounty+%26+Security+Automation;Exploring+AI+Security"
+  alt="Areas of security research"
 />
-
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-Offensive%20Security-087443?style=flat-square"/>
+  <img src="https://img.shields.io/badge/DOMAIN-Web%20%26%20API-087443?style=flat-square"/>
+  <img src="https://img.shields.io/badge/INTEREST-AI%20Security-087443?style=flat-square"/>
+</p>
 
 </div>
 
 ---
-
-<!-- ================= PROFILE IDENTITY ================= -->
-
-<div align="center">
-
-**FOCUS AREAS**
-
-`OFFENSIVE SECURITY` &nbsp; `WEB & API SECURITY` &nbsp; `BUG BOUNTY`
-
-`VULNERABILITY RESEARCH` &nbsp; `AI SECURITY` &nbsp; `SECURITY AUTOMATION`
-
-</div>
-
 
 <p align="center">
   <code>root@divyansh:~$ whoami</code>
