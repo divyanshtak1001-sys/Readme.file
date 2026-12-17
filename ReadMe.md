@@ -9,13 +9,10 @@
   width="100%"
   alt="Divyansh Tak | Offensive Security"
 />
-
 <h3>Security Researcher | Ethical Hacker</h3>
-
 <p>
   Web Application Security • API Security • Vulnerability Research
 </p>
-
 <img
   src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=1000&color=39D98A&center=true&vCenter=true&width=650&height=25&lines=Offensive+Security+%26+Vulnerability+Research;Web+%26+API+Penetration+Testing;Bug+Bounty+%26+Security+Automation;Exploring+AI+Security"
   alt="Areas of security research"
