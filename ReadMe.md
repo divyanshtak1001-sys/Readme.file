@@ -1,17 +1,30 @@
 <!-- ================= CYBERSECURITY PROFILE HEADER ================= -->
 
+<!-- ADVANCED CYBERSECURITY PROFILE HEADER -->
+
+<div align="center">
+
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:070B09,50:123522,100:070B09&height=190&section=header&text=DIVYANSH%20TAK&fontSize=52&fontColor=45FF96&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%7C%20PENETRATION%20TESTING&descAlignY=60&descSize=15&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020604,35:071C12,70:0D3B25,100:020604&text=DIVYANSH%20TAK&fontColor=45FF96&fontSize=58&fontAlignY=45&desc=OFFENSIVE%20SECURITY%20%7C%20VULNERABILITY%20RESEARCH&descAlignY=68&descSize=15&animation=fadeIn"
   width="100%"
-  alt="Divyansh Tak — Offensive Security and Penetration Testing"
+  alt="Divyansh Tak | Offensive Security"
 />
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=45FF96&center=true&vCenter=true&width=650&height=45&lines=ETHICAL+HACKER;PENETRATION+TESTER;BUG+BOUNTY+HUNTER;WEB+%26+API+SECURITY;VULNERABILITY+RESEARCH"
-    alt="Ethical Hacker | Penetration Tester | Bug Bounty Hunter"
-  />
-</p>
+<br/>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=800&color=45FF96&center=true&vCenter=true&width=850&height=45&lines=%3E+ETHICAL+HACKER;%3E+OFFENSIVE+SECURITY+RESEARCHER;%3E+WEB+%26+API+PENETRATION+TESTING;%3E+BUG+BOUNTY+%26+VULNERABILITY+RESEARCH;%3E+SECURITY+AUTOMATION+%26+AI+SECURITY"
+  alt="Cybersecurity specializations"
+/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-OFFENSIVE%20SECURITY-071C12?style=for-the-badge&labelColor=020604&color=45FF96"/>
+<img src="https://img.shields.io/badge/DOMAIN-WEB%20%26%20API%20SECURITY-071C12?style=for-the-badge&labelColor=020604&color=45FF96"/>
+<img src="https://img.shields.io/badge/INTEREST-AI%20SECURITY-071C12?style=for-the-badge&labelColor=020604&color=45FF96"/>
+
+</div>
+
 
 <p align="center">
   <code>root@divyansh:~$ whoami</code>
